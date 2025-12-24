@@ -1,0 +1,63 @@
+body {
+  font-family: Arial;
+  background: #fff5f7;
+  text-align: center;
+}
+
+.judul {
+  color: #d6336c;
+}
+
+.subjudul {
+  color: #555;
+}
+
+.katalog {
+  display: flex;
+  justify-content: center;
+}
+
+.produk {
+  background: white;
+  width: 220px;
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+  position: relative;
+}
+
+.produk img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.harga {
+  font-weight: bold;
+}
+
+/* POPUP */
+.popup {
+  display: none;
+  background: #ffd6e0;
+  padding: 10px;
+  border-radius: 10px;
+  font-size: 12px;
+  position: absolute;
+  top: -10px;
+  left: 10px;
+}
+
+/* MUNCUL SAAT DIHOVER */
+.produk:hover .popup {
+  display: block;
+}
+
+button {
+  margin-top: 10px;
+  padding: 8px;
+  background: #d6336c;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
